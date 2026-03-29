@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-jost: 'Jost', sans-serif;
+  --gold: #c9a84c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-jost);
+  color: #1a1a1a;
+  background: #fffdfa;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-cormorant);
+}
+
+/* Custom Gold Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f5f2ed; }
+::-webkit-scrollbar-thumb { background: var(--gold); }
+
+/* Luxury Button Styles */
+.btn-gold {
+  @apply relative overflow-hidden border border-[#c9a84c] text-[#c9a84c] px-8 py-4 uppercase tracking-[3px] text-[0.7rem] transition-all duration-500 z-10;
+}
+.btn-gold::before {
+  content: '';
+  @apply absolute top-0 left-[-100%] w-full h-full bg-[#c9a84c] transition-all duration-500 -z-10;
+}
+.btn-gold:hover::before { @apply left-0; }
+.btn-gold:hover { @apply text-white; }
+
+.btn-dark {
+  @apply bg-[#1a1a1a] text-white px-8 py-4 uppercase tracking-[3px] text-[0.7rem] hover:bg-transparent hover:text-[#1a1a1a] border border-[#1a1a1a] transition-all duration-500;
+}
+
+/* Grain Effect */
+.grain::after {
+  content: "";
+  @apply fixed inset-0 pointer-events-none opacity-[0.03] z-[9999];
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+}
