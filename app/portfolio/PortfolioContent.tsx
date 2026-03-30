@@ -27,11 +27,11 @@ const showcases = [
   },
   {
     primaryImg: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80",
-    secondaryImg: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80",
+    secondaryImg: "/scooty-dibakar.jpeg",
     eyebrow: "Destination Magic",
     title: "Behind Scooty & Dibakar",
     location: "Lake Como, Italy",
-    desc: "Capturing the magic of a destination Indian wedding. The timeless romance of Italian villas providing the perfect canvas for a spectacular multi-day celebration.",
+    desc: "Some love stories are private, some are public… and then there’s this one—government verified. No filters, no edits, just pure candid moment captured by the police and charged ₹1000 for premium access. Honestly, Netflix should take notes… this plot twist was insane 💀",
     href: "/weddings",
   },
 ];

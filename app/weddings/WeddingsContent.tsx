@@ -8,7 +8,7 @@ import { ArrowRight } from "lucide-react";
 // Expanded gallery with layout sizing properties
 const galleries = [
   {
-    src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80",
+    src: "/scooty-dibakar.jpeg",
     couple: "Behind Scooty & Dibakar",
     venue: "Ujjayanta Palace, Agartala",
     colSpan: "md:col-span-8", // Takes up 2/3 of the row

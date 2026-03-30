@@ -8,9 +8,9 @@ import { Lock, ArrowRight } from "lucide-react";
 // Reliable Unsplash images for Client Galleries
 const clientGalleries = [
   {
-    src: "https://images.unsplash.com/photo-1543269664-7e87ab01f22e?auto=format&fit=crop&w=800&q=80",
-    title: "Priyanka's Vidhi",
-    category: "Hindu Ceremony",
+    src: "/scooty-dibakar.jpeg",
+    title: "Behind Scooty & Dibakar",
+    category: "Police Ceremony",
   },
   {
     src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80",
